@@ -11,12 +11,12 @@ The purpose of this software is to offer text adventure game lovers or game enth
 # Development Environment
 
 C#
+
 .NET
+
 Visual Studio Code
 
 # Useful Websites
-
-{Make a list of websites that you found helpful in this project}
 
 - [Codecademy](https://www.codecademy.com/catalog/language/c-sharp)
 - [Microsoft C# for Beginners](https://learn.microsoft.com/en-us/shows/csharp-for-beginners/)
