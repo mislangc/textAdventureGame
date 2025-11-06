@@ -1,0 +1,14 @@
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\bin\Debug\net9.0\textAdventureGame.exe
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\bin\Debug\net9.0\textAdventureGame.deps.json
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\bin\Debug\net9.0\textAdventureGame.runtimeconfig.json
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\bin\Debug\net9.0\textAdventureGame.dll
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\bin\Debug\net9.0\textAdventureGame.pdb
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.AssemblyInfoInputs.cache
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.AssemblyInfo.cs
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.csproj.CoreCompileInputs.cache
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.dll
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\refint\textAdventureGame.dll
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.pdb
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\textAdventureGame.genruntimeconfig.cache
+C:\Users\dopekids\Desktop\BYU-Idaho\cse310projects\textAdventureGame\obj\Debug\net9.0\ref\textAdventureGame.dll
